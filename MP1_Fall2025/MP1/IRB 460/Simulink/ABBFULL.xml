@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/14/25||19:25:19" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.0.1"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="AB_ROBOT_Complete" uid="AB_ROBOT_Complete" version="265">
+<AssemblyFile name="AB_ROBOT_Complete.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="AB_ROBOT_Disk-1-1" uid="AB_ROBOT_Disk-1-1" entityUid="AB_ROBOT_Disk-1*:*Default">
+<Transform>
+<Rotation>0.99992598106428177 -0.012166856316804683 -5.3547365811103088e-16 5.3569296019605806e-16 0 1 -0.012166856316804683 -0.99992598106428177 0</Rotation>
+<Translation>0.82431679495067933 -0.94453407578230153 -0.24965704017203622</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_lower link-1-1" uid="AB_ROBOT_lower link-1-1" entityUid="AB_ROBOT_lower link-1*:*Default">
+<Transform>
+<Rotation>0.86610845498421141 -0.03763727426446601 0.49843713725083094 -0.49879054692149521 3.2437965941762775e-16 0.86672255670529064 -0.032621074577916388 -0.99929146678331116 -0.018773116615007038</Rotation>
+<Translation>0.18605798499814016 0.11429324266302215 -0.18724873962485961</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_P arm-1-1" uid="AB_ROBOT_P arm-1-1" entityUid="AB_ROBOT_P arm-1*:*Default">
+<Transform>
+<Rotation>0.66005859078219609 -0.037637274264466156 0.75027067936882796 -0.75080264798410268 7.9702096610795081e-16 0.66052659581583817 -0.024860420645695477 -0.99929146678331116 -0.028258165180664582</Rotation>
+<Translation>0.15812324798537084 0.44626769108257275 -0.18619660679536032</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_swing-1-1" uid="AB_ROBOT_swing-1-1" entityUid="AB_ROBOT_swing-1*:*Default">
+<Transform>
+<Rotation>0.99929146678331138 -0.037637274264458946 -2.4492531898178594e-16 2.493610175290916e-16 1.1315957562476401e-16 1 -0.037637274264458946 -0.99929146678331138 1.2246466731425444e-16</Rotation>
+<Translation>0.62699867965649436 -0.00099999999999991806 -0.2038563125009169</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_Foot-1-1" uid="AB_ROBOT_Foot-1-1" entityUid="AB_ROBOT_Foot-1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1.2246467991473535e-16 1.0000000000000002 0 -1.0000000000000002 1.2246467991473532e-16</Rotation>
+<Translation>0.62699867965644707 0 -0.20385631250105857</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_Tilt-1-1" uid="AB_ROBOT_Tilt-1-1" entityUid="AB_ROBOT_Tilt-1*:*Default">
+<Transform>
+<Rotation>0.99929146678331138 -0.037637274264459099 1.5295382148339254e-15 -1.6369284400186146e-15 2.7408630920433552e-16 1.0000000000000002 -0.037637274264459092 -0.99929146678331138 2.0469737016526324e-16</Rotation>
+<Translation>0.82527173894371364 -0.94453407578280602 -0.21132406116027005</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_upper link-1-1" uid="AB_ROBOT_upper link-1-1" entityUid="AB_ROBOT_upper link-1*:*Default">
+<Transform>
+<Rotation>0.93595049133196861 -0.0376372742644661 0.35011442895343203 -0.3503626725448179 2.5505856107721487e-16 0.93661411354263324 -0.035251602271373965 -0.99929146678331116 -0.013186695998600399</Rotation>
+<Translation>0.26288861688161508 -0.29461322541443341 -0.19014248550404669</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_P link-1-1" uid="AB_ROBOT_P link-1-1" entityUid="AB_ROBOT_P link-1*:*Default">
+<Transform>
+<Rotation>0.81533580096787261 -0.037637274264466197 0.5777637642203074 -0.57817341929288313 2.7281914791524309e-16 0.81591390307015632 -0.030708775346042702 -0.99929146678331116 -0.021760871554350216</Rotation>
+<Translation>0.30794844314237602 0.35506070920457966 -0.19183961701739674</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_link plate-1-1" uid="AB_ROBOT_link plate-1-1" entityUid="AB_ROBOT_link plate-1*:*Default">
+<Transform>
+<Rotation>0.48750174056775486 -0.037637274264466003 0.8723104312854173 -0.87292893042843456 2.3942490259782083e-16 0.48784739665295873 -0.018361246267033348 -0.99929146678331116 -0.032854665567921833</Rotation>
+<Translation>-0.49935928491731668 0.80517904295031628 -0.16143321069169503</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_Lower arm-1-1" uid="AB_ROBOT_Lower arm-1-1" entityUid="AB_ROBOT_Lower arm-1*:*Default">
+<Transform>
+<Rotation>0.81533580096787406 -0.037637274264464227 0.57776376422030551 -0.57817341929288113 3.569464602365402e-16 0.81591390307015765 -0.030708775346041203 -0.99929146678331116 -0.021760871554348943</Rotation>
+<Translation>0.24583755783488398 0.28600901598653045 -0.18950027509081113</Translation>
+</Transform>
+</Instance>
+<Instance name="AB_ROBOT_Upper arm-1-1" uid="AB_ROBOT_Upper arm-1-1" entityUid="AB_ROBOT_Upper arm-1*:*Default">
+<Transform>
+<Rotation>0.66005859078219487 -0.037637274264466163 0.75027067936882896 -0.75080264798410379 4.6662706251060504e-16 0.66052659581583695 -0.0248604206456952 -0.99929146678331116 -0.028258165180664846</Rotation>
+<Translation>-0.0048957868299807127 0.59310869643788233 -0.18005666431849454</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Distance name="Distance1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>-0.13999999999999752 0.08700000000000005 1.6874999999999998</Position>
+<Axis>0 1 1.4918621893400541e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Lower arm-1-1</Uid>
+</InstancePath>
+<Position>0.25999999999999973 0.14699999999999996 1.6875000000000007</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_Lower arm-1-1</Uid>
+</InstancePath>
+<Position>0.25999999999999984 0.094999999999999973 1.6875000000000002</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>0.25999999999999979 0.08700000000000005 1.6874999999999998</Position>
+<Axis>0 -1 -1.4918621893400541e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_P link-1-1</Uid>
+</InstancePath>
+<Position>-0.13999999999999774 -0.0030000000000003635 1.6874999978655159</Position>
+<Axis>0 -1 -3.5388358909926865e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>-0.13999999999999752 0.08700000000000005 1.6874999999999998</Position>
+<Axis>0 -1 -1.4918621893400541e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>-0.24451322816025051 0.035000000000000031 1.7980000000000003</Position>
+<Axis>0 1 1.5265566588595902e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_P link-1-1</Uid>
+</InstancePath>
+<Position>-0.13999999999999785 -0.0070000000000003948 1.6874999978655154</Position>
+<Axis>0 1 3.5388358909926865e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_link plate-1-1</Uid>
+</InstancePath>
+<Position>-0.004884259687037984 -0.22550000000000001 1.8283414688357651</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_lower link-1-1</Uid>
+</InstancePath>
+<Position>-0.004884278656400412 -0.26150000000000007 1.828341484082685</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_lower link-1-1</Uid>
+</InstancePath>
+<Position>-0.004884278656400412 -0.28400000000000003 1.828341484082685</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_link plate-1-1</Uid>
+</InstancePath>
+<Position>0.48981335161621176 -0.19600000000000004 1.8803362780547899</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_lower link-1-1</Uid>
+</InstancePath>
+<Position>-0.0048842879233957082 -0.28399999999999997 0.88334148408268398</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_swing-1-1</Uid>
+</InstancePath>
+<Position>0.26000000000000012 -0.19999999999999998 0.74250000000000005</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_swing-1-1</Uid>
+</InstancePath>
+<Position>-0.0048842778576777546 -0.19999999999999998 0.88334146883576714</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_lower link-1-1</Uid>
+</InstancePath>
+<Position>-0.0048842879233957082 -0.26149999999999995 0.88334148408268398</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_link plate-1-1</Uid>
+</InstancePath>
+<Position>0.48981335161621187 -0.23000000000000004 1.8803362780547896</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_upper link-1-1</Uid>
+</InstancePath>
+<Position>0.48981335161621686 -0.1825 1.880336278054785</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_link plate-1-1</Uid>
+</InstancePath>
+<Position>0.48981335161621187 -0.23000000000000004 1.8803362780547896</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_upper link-1-1</Uid>
+</InstancePath>
+<Position>0.48981335161621675 -0.14199999999999999 1.880336278054785</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_upper link-1-1</Uid>
+</InstancePath>
+<Position>1.5148133516162141 -0.187 1.8803362680032796</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.2099999999999995 -0.12499999999999258 1.5175000000000007</Position>
+<Axis>-1.6653345369377348e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.5148133329356952 -0.094999999999992882 1.880336282905966</Position>
+<Axis>0 -1 -1.6616396694457718e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_upper link-1-1</Uid>
+</InstancePath>
+<Position>1.514813351616215 -0.1825 1.8803362680032798</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.5049999999999999 7.2719608112947753e-15 1.4700000000000004</Position>
+<Axis>-1.619412632836572e-15 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Disk-1-1</Uid>
+</InstancePath>
+<Position>1.5050000000000003 7.2442052356791464e-15 1.4845522109807341</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Disk-1-1</Uid>
+</InstancePath>
+<Position>1.5043705591540957 -0.039995047246139476 1.4359999999999999</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.5849999999999991 7.2719608112947753e-15 1.5010000000000003</Position>
+<Axis>1.1617820487821775e-16 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_Lower arm-1-1</Uid>
+</InstancePath>
+<Position>0.2599999999999999 -0.063000000000000722 0.74250000000000016</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_P arm-1-1</Uid>
+</InstancePath>
+<Position>0.25999999999999995 -0.063000000000000708 0.74250000000000005</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Lower arm-1-1</Uid>
+</InstancePath>
+<Position>0.2599999999999999 -0.019000000000000627 0.74249999999999994</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_P arm-1-1</Uid>
+</InstancePath>
+<Position>0.2599999999999999 -0.013500000000000706 0.74249999999999983</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric15">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Foot-1-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.224606288817808e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_swing-1-1</Uid>
+</InstancePath>
+<Position>2.2204460492503131e-16 0 0.22999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Foot-1-1</Uid>
+</InstancePath>
+<Position>0.17000000000000004 0 0.2345000000000001</Position>
+<Axis>-1.224606288817808e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_swing-1-1</Uid>
+</InstancePath>
+<Position>-0.16999999999999993 0 0.23549999999999996</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric16">
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.2849999999999993 0.095000000000007356 1.6875000000000007</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>1.2849999999999999 0.33556349186104106 1.6874999999999998</Position>
+<Axis>0 -1 -1.4918621893400541e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Tilt-1-1</Uid>
+</InstancePath>
+<Position>1.2849999999999993 -0.079999999999992757 1.6875000000000004</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Upper arm-1-1</Uid>
+</InstancePath>
+<Position>1.2849999999999997 -0.042499999999999954 1.6874999999999993</Position>
+<Axis>0 1 1.4918621893400541e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric17">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_P link-1-1</Uid>
+</InstancePath>
+<Position>-0.14000000000000015 -0.0030000000000000304 0.74249999786551624</Position>
+<Axis>0 -1 -3.5388358909926865e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_P arm-1-1</Uid>
+</InstancePath>
+<Position>-0.13999999999999771 0.031499999999999362 0.74250000000000005</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric18">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AB_ROBOT_swing-1-1</Uid>
+</InstancePath>
+<Position>0.26000000000000012 0.11249999999999999 0.74250000000000016</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cone">
+<InstancePath>
+<Uid>AB_ROBOT_Lower arm-1-1</Uid>
+</InstancePath>
+<Position>0.25999999999999995 -6.6613381477509392e-16 0.74250000000000038</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Foot-1-1</Uid>
+</InstancePath>
+<Position>-0.40000000000000002 -0.40000000000000024 0</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Complete</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Foot-1-1</Uid>
+</InstancePath>
+<Position>-0.62699867965644696 0.26299999999998958 0.2070000000000001</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Complete</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Foot-1-1</Uid>
+</InstancePath>
+<Position>-0.58499867965644703 -0.19540000000001109 0.014000000000000005</Position>
+<Axis>-3.4914833676098361e-15 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AB_ROBOT_Disk-1-1</Uid>
+</InstancePath>
+<Position>1.5043705591540957 -0.039995047246139476 1.4359999999999999</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Parallel>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="AB_ROBOT_Disk-1" uid="AB_ROBOT_Disk-1*:*Default" version="147">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_Disk-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.78532695396396834</Mass>
+<CenterOfMass>1.5049999999999999 7.2473398403053239e-15 1.4558819182939253</CenterOfMass>
+<Inertia>0.0013452333797338608 0.0013452333797338606 0.0024815856430670485 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_Disk-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_Foot-1" uid="AB_ROBOT_Foot-1*:*Default" version="147">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_Foot-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>66.877893141704689</Mass>
+<CenterOfMass>-4.8036633689130248e-05 0.00014124082585528162 0.10689013349001197</CenterOfMass>
+<Inertia>2.4891990544393647 2.4158257956584173 4.4594580116157836 -0.00091137375892963218 0.078194533413085868 0.0047825320536292303</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_Foot-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_Lower arm-1" uid="AB_ROBOT_Lower arm-1*:*Default" version="151">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_Lower arm-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>12.893706983732406</Mass>
+<CenterOfMass>0.28113933165595234 0.017660293821533404 1.140745116548243</CenterOfMass>
+<Inertia>1.6698894408747129 1.6340017943295437 0.14858317091688386 0.089022563405499772 0.0059196799431633969 0.0020841263915716214</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_Lower arm-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_P arm-1" uid="AB_ROBOT_P arm-1*:*Default" version="143">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_P arm-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>5.2419010138627913</Mass>
+<CenterOfMass>0.1355986497194214 -0.079452948269017762 0.74073623200618133</CenterOfMass>
+<Inertia>0.039957305359375722 0.16723788188750979 0.14429309760387515 0.0032931966371261899 -0.016954729839708828 0.017489152034067087</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_P arm-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_P link-1" uid="AB_ROBOT_P link-1*:*Default" version="145">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_P link-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.9462997040739056</Mass>
+<CenterOfMass>-0.13999999999999863 -0.037162965249373799 1.2149999978655166</CenterOfMass>
+<Inertia>0.46858188227578063 0.46917322736511158 0.0032049544709343561 0 6.7406030489284113e-09 0</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_P link-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_Tilt-1" uid="AB_ROBOT_Tilt-1*:*Default" version="148">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_Tilt-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>9.8462613695189471</Mass>
+<CenterOfMass>1.4676187251738502 -0.015691886405578923 1.6271527642025019</CenterOfMass>
+<Inertia>0.13790565298661867 0.15402743502938063 0.11570136569422428 0.019158284212707394 0.013715168237735366 0.0029071584435965032</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_Tilt-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_Upper arm-1" uid="AB_ROBOT_Upper arm-1*:*Default" version="150">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_Upper arm-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>10.502317600689931</Mass>
+<CenterOfMass>0.41908436342703853 -0.004315444718089664 1.7332376965899372</CenterOfMass>
+<Inertia>0.073677059137699702 1.9567834530866886 1.9563828250298354 -0.0014150959361413358 -0.01197437736249405 -0.026032342872461943</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_Upper arm-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_link plate-1" uid="AB_ROBOT_link plate-1*:*Default" version="144">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_link plate-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.8514055812112322</Mass>
+<CenterOfMass>0.25359525487602985 -0.21275599507805712 1.7701221301042744</CenterOfMass>
+<Inertia>0.020334411341264496 0.072235604972779435 0.054759445870429753 -0.00023414663047696048 -0.0040696639910396499 -0.0017082417932483343</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_link plate-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_lower link-1" uid="AB_ROBOT_lower link-1*:*Default" version="145">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_lower link-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.4433191510161727</Mass>
+<CenterOfMass>-0.034408863338163356 -0.26150000000000001 1.3558414843722133</CenterOfMass>
+<Inertia>0.2011298155231844 0.20286732153715101 0.0020150774741313432 -7.4356224529851432e-10 -1.9525921976212635e-09 0</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_lower link-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_swing-1" uid="AB_ROBOT_swing-1*:*Default" version="148">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_swing-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>102.65699570919381</Mass>
+<CenterOfMass>0.14800603904399484 0.022758713673365332 0.56855281849814665</CenterOfMass>
+<Inertia>9.7334523414748606 6.6210921357445178 8.6318049998816058 0.23887916051348934 -1.8582665926840785 0.17420179922919618</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_swing-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="AB_ROBOT_upper link-1" uid="AB_ROBOT_upper link-1*:*Default" version="144">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AB_ROBOT_upper link-1.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.4155205241960707</Mass>
+<CenterOfMass>1.0023133516162159 -0.16450009291111817 1.8803362730290329</CenterOfMass>
+<Inertia>0.00070606752210667528 0.23134320147878557 0.23090844055328583 0 -7.4793587923685232e-09 0</Inertia>
+</MassProperties>
+<GeometryFile name="AB_ROBOT_upper link-1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
